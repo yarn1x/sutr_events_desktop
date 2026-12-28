@@ -271,6 +271,8 @@ namespace college_events_desktop.Model
         /// </returns>
         internal async Task<List<Organizer>> GetListOfOrganizers() => await GetAsync<List<Organizer>>("organizers");
 
+        internal async Task<List<Supervisor>> GetListOfSupervisors() => await GetAsync <List<Supervisor>>("supervisors");
+
         internal async Task<List<EventGroupsActualAttendances>> GetListOfEventGroupsStatistics(int eventId) => await GetAsync<List<EventGroupsActualAttendances>>($"events/{eventId}/statistics");
 
         internal async Task<List<AuthorizedUser>> GetListOfAuthorizedUsers() => await GetAsync<List<AuthorizedUser>>("users");

@@ -189,6 +189,7 @@
     <Compile Include="Services\ImageService.cs" />
     <Compile Include="Services\LoadingService.cs" />
     <Compile Include="Services\OverlayService.cs" />
+    <Compile Include="Services\PasswordGenerator.cs" />
     <Compile Include="Services\SessionService.cs" />
     <Compile Include="Services\UserNotificationService.cs" />
     <Compile Include="Settings.cs" />
@@ -208,6 +209,9 @@
     </Compile>
     <Compile Include="View\Controls\Containers\MultiComboBox.xaml.cs">
       <DependentUpon>MultiComboBox.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Controls\PasswordField.xaml.cs">
+      <DependentUpon>PasswordField.xaml</DependentUpon>
     </Compile>
     <Compile Include="View\Controls\SimpleTextPlaceholder.xaml.cs">
       <DependentUpon>SimpleTextPlaceholder.xaml</DependentUpon>
@@ -282,6 +286,9 @@
     <Compile Include="View\Layers\Supervisors\page_Supervisor.xaml.cs">
       <DependentUpon>page_Supervisor.xaml</DependentUpon>
     </Compile>
+    <Compile Include="View\Layers\Supervisors\page_SupervisorList.xaml.cs">
+      <DependentUpon>page_SupervisorList.xaml</DependentUpon>
+    </Compile>
     <Compile Include="View\Layers\Users\control_supervisor_group_tuple.xaml.cs">
       <DependentUpon>control_supervisor_group_tuple.xaml</DependentUpon>
     </Compile>
@@ -323,6 +330,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="View\Controls\Containers\MultiComboBox.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Controls\PasswordField.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -419,6 +430,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="View\Layers\Supervisors\page_Supervisor.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Layers\Supervisors\page_SupervisorList.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -620,6 +635,9 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="View\Layers\General\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="View\Resources\icons\ico_sparkles.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

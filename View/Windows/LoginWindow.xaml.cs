@@ -34,19 +34,26 @@ namespace college_events_desktop.View.Windows
         private async void Login_Click(object sender, RoutedEventArgs e)
         {
             btn_login.IsEnabled = false;
+            loading_interface loading_Interface = new loading_interface();
+            loading_Interface.AddInterfaceToContainer(grid_main, new Thickness(0, 90, 0, 0));
+
             try
             {
                 var response = await _apiClient.LoginAsync(edit_login.Text, edit_password.Password);
 
                 if (response == null || string.IsNullOrEmpty(response.accessToken))
                 {
+                    //убираем интерфейс загрузки
+                    loading_Interface.RemoveInterface(grid_main);
                     UserNotificationService.ShowWarning("Неверный логин или пароль.");
                     return;
                 }
 
-                _session.SetSession(response); // Сохраняем токены и данные пользователя
-
-                // Открываем MainWindow через DI
+                //сохраняем токены и данные пользователя
+                _session.SetSession(response);
+                //убираем интерфейс загрузки
+                loading_Interface.RemoveInterface(grid_main);
+                //открываем MainWindow через DI
                 var mainWindow = App.Services.GetRequiredService<MainWindow>();
                 mainWindow.Show();
                 this.Close();
@@ -57,46 +64,11 @@ namespace college_events_desktop.View.Windows
             }
             finally
             {
+                //убираем интерфейс загрузки
+                loading_Interface.RemoveInterface(grid_main);
                 btn_login.IsEnabled = true;
             }
         }
-
-
-        #region Показать пароль функционал
-        private void edit_password_view_TextChanged(object sender, System.Windows.Controls.TextChangedEventArgs e)
-        {
-            if (edit_password.Password != edit_password_view.Text)
-            {
-                edit_password.Password = edit_password_view.Text;
-            }
-        }
-
-        private void edit_password_PasswordChanged(object sender, RoutedEventArgs e)
-        {
-            if (edit_password_view.Text != edit_password.Password)
-            {
-                edit_password_view.Text = edit_password.Password;
-            }
-        }
-
-        private bool isPasswordVisible = false;
-        private async void tgbtn_see_pw_Click(object sender, RoutedEventArgs e)
-        {
-            if (!isPasswordVisible)
-            {
-                Color newColor = Color.FromArgb(0xFF, 0x00, 0x8C, 0xFF);
-                await UIAnimations.ChangeColorAsync<ToggleButton>(sender as ToggleButton, newColor, 1, System.Windows.Media.Animation.EasingMode.EaseOut);
-                isPasswordVisible = !isPasswordVisible;
-            }
-            else
-            {
-                Color newColor = Color.FromArgb(0xFF, 0xFF, 0xFF, 0xFF);
-                await UIAnimations.ChangeColorAsync<ToggleButton>(sender as ToggleButton, newColor, 1, System.Windows.Media.Animation.EasingMode.EaseOut);
-                isPasswordVisible = !isPasswordVisible;
-            }
-        }
-        #endregion
-
         #endregion
 
     }

@@ -298,3 +298,7 @@ C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\co
 C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\college_.E4C484A1.Up2Date
 C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\college_events_desktop.exe
 C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\college_events_desktop.pdb
+C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Layers\Supervisors\page_SupervisorList.g.cs
+C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Controls\PasswordField.g.cs
+C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Layers\Supervisors\page_SupervisorList.baml
+C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Controls\PasswordField.baml

@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace college_events_desktop.DataModels
 {
-    internal class Supervisor
+    public class Supervisor
     {
         public string firstName {  get; set; }
         public string lastName {  get; set; }

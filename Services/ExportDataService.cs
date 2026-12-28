@@ -93,12 +93,15 @@ namespace college_events_desktop.Services
             }
             catch (Exception)
             {
-                return false; // Или пробрасываем исключение наверх для логирования
+                return false; //пробрасываем исключение наверх для логирования
             }
         }
     }
 
-    // Вспомогательные классы для описания таблицы
+
+
+    //вспомогательные классы для описания таблицы
+
     public class ExportColumn
     {
         public string Header { get; set; }

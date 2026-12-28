@@ -38,6 +38,10 @@ namespace college_events_desktop.Services
         public List<Organizer> organizers {  get; private set; }
 
 
+        /// <summary> Возвращает список кураторов из БД. Для получения вызвать метод </summary>
+        public List<Supervisor> supervisors { get; private set; }
+
+
         /// <summary> Возвращает полученный список всех доступных групп из БД. Для получения вызвать метод <see cref="LoadGroupsListAsync"/> </summary>
         public List<Group> groups { get; private set; }
 
@@ -103,6 +107,10 @@ namespace college_events_desktop.Services
         public async Task LoadGroupsListAsync()
         {
             groups = await apiClient.GetListOfGroups();
+        }
+        public async Task LoadSupervisorsListAsync()
+        {
+            supervisors = await apiClient.GetListOfSupervisors();
         }
         public async Task LoadEventGroupsAsync(int eventId)
         {

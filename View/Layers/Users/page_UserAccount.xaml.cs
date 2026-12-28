@@ -234,5 +234,24 @@ namespace college_events_desktop.View.Layers.Users
 
         #endregion
 
+        private void btn_generate_password_Click(object sender, RoutedEventArgs e)
+        {
+            string surname = edit_surname.Text;
+
+            if (!string.IsNullOrEmpty(surname))
+            {
+                PasswordGenerator pg = new PasswordGenerator(6);
+                string password = pg.GeneratePassword(surname);
+                edit_password.Password = password;
+                pg = null;
+            }
+            else
+            {
+                PasswordGenerator pg = new PasswordGenerator(8);
+                string password = pg.GeneratePassword(null);
+                edit_password.Password = password;
+                pg = null;
+            }
+        }
     }
 }
