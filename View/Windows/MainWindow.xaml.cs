@@ -5,6 +5,7 @@ using college_events_desktop.View.Layers.Events;
 using college_events_desktop.View.Layers.Groups;
 using college_events_desktop.View.Layers.Organizers;
 using college_events_desktop.View.Layers.Settings;
+using college_events_desktop.View.Layers.Supervisors;
 using college_events_desktop.View.Layers.Users;
 using college_events_desktop.ViewModels;
 using System;
@@ -23,6 +24,7 @@ namespace college_events_desktop.View.Windows
         page_EventList eventList;
         page_OrganizerList organizerList;
         page_GroupList groupList;
+        page_SupervisorList supervisorList;
         page_UserList userList;
         page_UserAccount userAccount;
         events_nav_buttons events_Nav_Buttons;
@@ -48,6 +50,7 @@ namespace college_events_desktop.View.Windows
             eventList = new page_EventList(this, _dataService);
             organizerList = new page_OrganizerList(this, _dataService);
             groupList = new page_GroupList(this, _dataService);
+            supervisorList = new page_SupervisorList(this, _dataService);
             userList = new page_UserList(this, _dataService);
             userAccount = new page_UserAccount(this, _dataService); //конструктор под создание новой учётки
 			events_Nav_Buttons = new events_nav_buttons(this, eventList);
@@ -189,6 +192,12 @@ namespace college_events_desktop.View.Windows
         }
 
 
+        private void btn_goto_supervisors_Click(object sender, RoutedEventArgs e)
+        {
+            mainframe.Navigate(supervisorList);
+        }
+
+
         private void btn_organizers_Click(object sender, RoutedEventArgs e)
         {
             mainframe.Navigate(organizerList);
@@ -248,8 +257,8 @@ namespace college_events_desktop.View.Windows
             text_menu_supervisors.Visibility = visibility;
             text_menu_users.Visibility = visibility;
         }
+
         #endregion
 
-        
     }
 }

@@ -15,7 +15,7 @@ namespace college_events_desktop.DataModels
         public int userTypeId { get; set; }
         public string typeName { get; set; }
         public string email {  get; set; }
-        public string mobilePhone { get; set; }
+        public string phone { get; set; }
         public int eventsCount { get; set; }
     }
 }

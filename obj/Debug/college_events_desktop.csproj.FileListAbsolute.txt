@@ -302,3 +302,5 @@ C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\Vi
 C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Controls\PasswordField.g.cs
 C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Layers\Supervisors\page_SupervisorList.baml
 C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Controls\PasswordField.baml
+C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Layers\Supervisors\control_supervisor_card.g.cs
+C:\Desktop\Prog\СИстемный прогер\sutr_events_desktop\obj\Debug\View\Layers\Supervisors\control_supervisor_card.baml

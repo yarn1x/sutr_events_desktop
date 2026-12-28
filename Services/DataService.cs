@@ -38,7 +38,7 @@ namespace college_events_desktop.Services
         public List<Organizer> organizers {  get; private set; }
 
 
-        /// <summary> Возвращает список кураторов из БД. Для получения вызвать метод </summary>
+        /// <summary> Возвращает список кураторов из БД. Для получения вызвать метод <see cref="LoadSupervisorsListAsync"/></summary>
         public List<Supervisor> supervisors { get; private set; }
 
 

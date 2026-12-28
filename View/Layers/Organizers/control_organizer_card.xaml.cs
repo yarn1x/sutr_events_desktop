@@ -40,7 +40,7 @@ namespace college_events_desktop.View.Layers.Organizers
                     surName = organizer.surName,
                 },
                 Email = organizer.email,
-                Phone = organizer.mobilePhone,
+                Phone = organizer.phone,
             };
             DataContext = organizer;
 

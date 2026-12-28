@@ -6,7 +6,11 @@
              xmlns:local="clr-namespace:college_events_desktop.View.Controls.Containers"
              mc:Ignorable="d" 
              d:DesignHeight="450" d:DesignWidth="800">
-    <ScrollViewer VerticalScrollBarVisibility="Visible" Style="{DynamicResource MinimalScrollViewerStyle}">
-        <StackPanel x:Name="stack"/>
+    <ScrollViewer x:Name="scrollViewer"
+                  VerticalScrollBarVisibility="Disabled"
+                  HorizontalScrollBarVisibility="Disabled"
+                  Style="{DynamicResource MinimalScrollViewerStyle}"
+                  PreviewMouseWheel="ScrollViewer_PreviewMouseWheel">
+        <StackPanel x:Name="stack" Orientation="Vertical" />
     </ScrollViewer>
 </UserControl>

@@ -92,7 +92,7 @@
 							</Grid>
 						</Button>
 
-						<Button Margin="0,10,0,0" Height="50" Style="{DynamicResource ButtonStyle_accent}" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+						<Button x:Name="btn_goto_supervisors" Margin="0,10,0,0" Height="50" Style="{DynamicResource ButtonStyle_accent}" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" Click="btn_goto_supervisors_Click">
 							<StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="10,0,0,0" VerticalAlignment="Center">
 								<Border Width="25" Height="25" Margin="0,0,10,0" Background="White">
 									<Border.OpacityMask>

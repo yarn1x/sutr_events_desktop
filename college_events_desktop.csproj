@@ -283,6 +283,9 @@
     <Compile Include="View\Layers\Settings\page_Settings.xaml.cs">
       <DependentUpon>page_Settings.xaml</DependentUpon>
     </Compile>
+    <Compile Include="View\Layers\Supervisors\control_supervisor_card.xaml.cs">
+      <DependentUpon>control_supervisor_card.xaml</DependentUpon>
+    </Compile>
     <Compile Include="View\Layers\Supervisors\page_Supervisor.xaml.cs">
       <DependentUpon>page_Supervisor.xaml</DependentUpon>
     </Compile>
@@ -426,6 +429,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="View\Layers\Settings\page_Settings.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Layers\Supervisors\control_supervisor_card.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -633,9 +640,7 @@
   <ItemGroup>
     <Resource Include="View\Resources\icons\ico_file_export_skeleton.png" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="View\Layers\General\" />
-  </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
     <Resource Include="View\Resources\icons\ico_sparkles.png" />
   </ItemGroup>
